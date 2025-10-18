@@ -72,7 +72,7 @@ class Hospital:
              
 
 
-print("\n** ***** ***** ***** ***** ***** ***** ***** ***** **\n      OCR3 GROUP1 HOSPITAL MANAGEMENT SYSTEM\n** ***** ***** ***** ***** ***** ***** ***** ***** **\n")
+print("\n** ***** ***** ***** ***** ***** ***** ***** ***** **\n     OCR3 GROUP1 HOSPITAL MANAGEMENT SYSTEM\n** ***** ***** ***** ***** ***** ***** ***** ***** **\n")
 
 hospital = Hospital()
 

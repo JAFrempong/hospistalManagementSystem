@@ -1,0 +1,3 @@
+git init - start tracking our files to git
+git status - to check all files ready to commit
+git add filename.ext - add a file
